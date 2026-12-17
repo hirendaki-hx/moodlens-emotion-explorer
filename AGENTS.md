@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## MoodLens architecture
+- Keep the frontend on React/TanStack Start and Tailwind; the separately owned FastAPI model is called directly over JSON REST using `VITE_API_BASE_URL` because model ownership must remain external.
+- Keep reusable MoodLens UI in `src/components/moodlens` and client-safe prediction validation in `src/lib/emotions.ts` to separate presentation from the API contract.
