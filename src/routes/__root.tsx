@@ -84,10 +84,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "MoodLens — Emotion Detection" },
-      { name: "description", content: "Explore the emotion behind your words with an educational NLP model." },
+      {
+        name: "description",
+        content: "Explore the emotion behind your words with an educational NLP model.",
+      },
       { name: "author", content: "Lovable" },
       { property: "og:title", content: "MoodLens — Emotion Detection" },
-      { property: "og:description", content: "Explore the emotion behind your words with an educational NLP model." },
+      {
+        property: "og:description",
+        content: "Explore the emotion behind your words with an educational NLP model.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
@@ -100,7 +106,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700;750;800&display=swap" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700;750;800&display=swap",
+      },
     ],
   }),
   shellComponent: RootShell,
@@ -129,7 +138,11 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <div className="app-shell"><Header /><Outlet /><Footer /></div>
+      <div className="app-shell">
+        <Header />
+        <Outlet />
+        <Footer />
+      </div>
     </QueryClientProvider>
   );
 }
